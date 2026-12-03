@@ -1,0 +1,17 @@
+[package]
+name = "rstat-core"
+version = "1.0.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+statrs = { version = "0.18", default-features = false }
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+csv = "1"
+
+[dev-dependencies]
+serde_json = "1"
+
+[target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
+proptest = "1"

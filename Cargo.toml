@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/rstat-core"]
+resolver = "2"
